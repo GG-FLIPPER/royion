@@ -4,15 +4,15 @@ Royion is a friend-specific edition of the daily trivia dive. It keeps the origi
 
 ## What is inside
 
-- **Daily Dive** — seven prompts in a fresh daily challenge.
-- **Unlimited Ocean** — keep diving with an endless stream of prompts.
+- **Daily Dive** — seven prompts in a fresh daily challenge across familiar general-knowledge topics.
+- **Unlimited Ocean** — keep diving with an endless stream from the 224-question curated pool.
 - **Themed Packs** — explore alternate prompt sets and visual worlds.
 - **Shrimp Relay** — pass the keyboard around for same-device party play.
 - **Answer tiers** — score from Plankton to **One in a Royion**.
 - **Field guide and archive** — browse discovered answers and dive history.
 - **Dive buddies** — unlock and equip illustrated or friend-photo companions.
 - **Offline-first storage** — scores, settings, and progress stay in your browser.
-- **Optional live lookup** — Wikipedia and Wikidata can help verify niche answers; disable it in Settings to keep play local.
+- **Optional live lookup** — Wikipedia and Wikidata can help verify answers; disable it in Settings to keep play local.
 
 ## Reaction mapping
 
@@ -51,14 +51,15 @@ Open <http://localhost:4173/> in a browser. The same static files are deployed t
 ## Project layout
 
 ```text
-index.html   App shell and dialogs
-app.js       Game state, prompts, rendering, audio, sprites, and interactions
-styles.css   Pixel-inspired responsive visual system
+index.html        App shell and dialogs
+app.js            Game state, rendering, audio, sprites, and interactions
+question-pool.js  Curated daily and unlimited question tracks
+styles.css        Pixel-inspired responsive visual system
 ```
 
 ## Privacy
 
-Royion does not require an account or backend. Local progress is stored with `localStorage` in your browser. If Live Archive Search is enabled, the current prompt and submitted answer may be sent to the public Wikipedia/Wikidata APIs to check niche entries. Turning the setting off keeps play local.
+Royion does not require an account or backend. Local progress is stored with `localStorage` in your browser. If Live Archive Search is enabled, the current prompt and submitted answer may be sent to the public Wikipedia/Wikidata APIs to check entries. Turning the setting off keeps play local.
 
 ## Attribution
 
